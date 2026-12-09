@@ -14,22 +14,27 @@ I'm interested in the intersection of theoretical computer science and practical
 
 ## Selected Projects
 
-### EduFlow — Educational Institute Management Platform
-[Repository](https://github.com/Irham-Dipra/EduFlow-Educational-Institute-Management-Platform) · [Live Site](https://science-point-by-dr-talha.vercel.app) · FastAPI, React, Supabase
-
-A web application used by a coaching centre to manage its daily operations.
-- Student and batch management, programme enrolment and ID-card generation.
-- Fee processing, attendance tracking and academic performance records.
-- FastAPI backend, React frontend and Supabase PostgreSQL database.
-
 ### Automated Maze-Solving Robot
-[Repository](https://github.com/Irham-Dipra/Automated-Maze-Solver_CSE-316) · C, C++, ESP32, ATmega32
+[Repository](https://github.com/Irham-Dipra/Automated-Maze-Solver_CSE-316) · [Demo video](https://github.com/Irham-Dipra/Automated-Maze-Solver_CSE-316#demo) · C, C++, ESP32, ATmega32
 
 An autonomous two-wheel-drive robot that explores an unknown maze and finds its way out.
 - Dual-microcontroller architecture with ESP32-based sensing and decision-making and ATmega32-based motor control.
 - Framed, checksummed UART communication between controllers.
 - Gyroscope-based heading control, wall-centering and precise turns using sensor feedback.
 - Right-hand-rule maze solving, dead-end recovery and path reduction for a speed run.
+
+<p>
+  <a href="https://github.com/Irham-Dipra/Automated-Maze-Solver_CSE-316#demo"><img src="assets/maze-demo-play.jpg" alt="Full maze-solving run (click to watch)" height="260"></a>
+  <img src="assets/robot-side.jpg" alt="The maze-solving robot" height="260">
+</p>
+
+### EduFlow — Educational Institute Management Platform
+[Repository](https://github.com/Irham-Dipra/EduFlow-Educational-Institute-Management-Platform) · [Live Demo](https://eduflow-demo-gamma.vercel.app) · FastAPI, React, Supabase
+
+A web application in real use by a coaching centre that teaches hundreds of students, managing its daily operations. The live demo runs the same code on made-up sample data, with no sign-in needed.
+- Student and batch management, programme enrolment and ID-card generation.
+- Fee processing, attendance tracking and academic performance records.
+- FastAPI backend, React frontend and Supabase PostgreSQL database.
 
 ### LitLoom — Book Discovery and Management Platform
 [Repository](https://github.com/Irham-Dipra/LitLoom-A-Book-Management-Platform) · [Live Site](https://litloom-site.vercel.app) · React, Node.js, PostgreSQL
@@ -59,9 +64,15 @@ A local-first workspace for studying PDFs, lecture slides and other documents.
 
 ## Coursework
 
-**Completed:** Data Structures and Algorithms · Operating Systems · Compiler Design · Microcontrollers and Embedded Systems · Database Systems · Artificial Intelligence
+**Completed (BUET CSE, Level 1-1 to 3-1):**
 
-**Currently Studying (Level 3, Term 2):** Machine Learning · Computer Networks · Data Communication · Information System Design
+- **Programming and Algorithms:** CSE 101 Structured Programming Language · CSE 107 Object Oriented Programming Language · CSE 105 Data Structures and Algorithms I · CSE 207 Data Structures and Algorithms II
+- **Theory:** CSE 103 Discrete Mathematics · CSE 211 Theory of Computation · CSE 309 Compiler · CSE 301 Mathematics for Computing and Data Science
+- **Systems and Hardware:** CSE 205 Digital Logic Design · CSE 209 Computer Architecture · CSE 313 Operating System · CSE 315 Microprocessors, Microcontrollers, and Embedded Systems · CSE 219 Signals and Linear Systems
+- **Software and Data:** CSE 215 Database · CSE 213 Software Engineering · CSE 317 Artificial Intelligence · CSE 200 Technical Writing and Presentation
+- **Mathematics:** MATH 141 Calculus I · MATH 143 Linear Algebra · MATH 241 Advanced Calculus · MATH 243 Probability and Statistics
+
+**Currently Studying (Level 3, Term 2):** CSE 329 Machine Learning · CSE 321 Computer Networks · CSE 311 Data Communication · CSE 325 Information System Design
 
 ## Contact
 
